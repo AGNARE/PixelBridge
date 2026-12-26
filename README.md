@@ -1,3 +1,27 @@
+# PixelBridge — Web-to-Figma Import Tool
+
+PixelBridge is an AI-assisted developer tool that converts web pages and HTML/CSS into editable Figma layers. It is designed to accelerate design exploration and handoff between web implementation and UI design.
+
+### Key features
+- Import a website by URL or HTML/CSS source into Figma Desktop.
+- Capture browser-rendered geometry and computed styles instead of relying only on HTML parsing.
+- Convert a normalized intermediate representation into editable Figma layers.
+- Local HTTP bridge for AI-assisted design workflows.
+
+### Technology stack
+| Layer | Technologies |
+| --- | --- |
+| Capture engine | Node.js 20+, Chrome DevTools Protocol (CDP) |
+| Plugin | JavaScript, Figma Plugin API |
+| UI | HTML, CSS, JavaScript |
+| Integration | Local HTTP API, JSON intermediate representation |
+
+**Project status:** experimental developer tool, built with AI assistance. Imports may require manual adjustments; it is not affiliated with Figma.
+
+---
+
+## Detailed setup and technical documentation (Russian)
+
 # PixelBridge — Web → Figma Bridge
 
 Собственный плагин для Figma Desktop, который переносит веб-страницы и
